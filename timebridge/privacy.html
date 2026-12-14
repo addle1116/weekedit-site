@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Privacy Policy ��� TimeBridge for Jira</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>body{font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#1f2328}h1{font-size:1.8em}h2{font-size:1.25em;margin-top:1.6em}a{color:#0b5cad}table{border-collapse:collapse}td,th{border:1px solid #d0d7de;padding:6px 10px}footer{margin-top:3em;font-size:.9em;color:#57606a}</style><meta name="robots" content="index,follow">
+</head>
+<body>
+
+<h1 id="privacy-policy--timebridge-for-jira">Privacy Policy – TimeBridge
+for Jira</h1>
+<p>Last updated: December 14, 2026</p>
+<p>This policy explains what data TimeBridge for Jira ("the app")
+handles. The app is published by Chang An, an individual developer based
+in Taiwan ("we"). Contact: <a
+href="mailto:addle@weekedit.tw">addle@weekedit.tw</a>.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The app runs entirely on Atlassian Forge, inside Atlassian's cloud.
+We run no servers of our own.</li>
+<li>Time data is sent only between your Jira site and your own Harvest
+account.</li>
+<li>We do not collect analytics, tracking data, email addresses, or
+issue titles and descriptions.</li>
+<li>We cannot see your data. It stays in your Jira site's Forge storage
+and in your Harvest account.</li>
+</ul>
+<h2
+id="data-the-app-stores-in-atlassian-forge-storage-for-your-jira-site">Data
+the app stores (in Atlassian Forge storage for your Jira site)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Each connected person's Harvest personal access token and Harvest
+account ID</td>
+<td>To call Harvest as that person. The token is kept in Forge's
+encrypted secret storage and is never shown again; only its last four
+characters are displayed.</td>
+</tr>
+<tr class="even">
+<td>Each connected person's Harvest user ID and name, and connection
+time</td>
+<td>To show who is connected and to sync only that person's own
+time</td>
+</tr>
+<tr class="odd">
+<td>Project mappings (Jira project ID ↔︎ Harvest project and task)</td>
+<td>To know where time should go</td>
+</tr>
+<tr class="even">
+<td>Link records: Jira issue ID and key, Jira worklog ID, Harvest time
+entry ID, date, duration, short hashes of the content, sync status, and
+change times</td>
+<td>To keep each Jira worklog paired with its Harvest entry and avoid
+duplicates</td>
+</tr>
+<tr class="odd">
+<td>When both sides changed the same entry: a short copy of the
+overwritten value (date, duration and up to 40 characters of the
+note)</td>
+<td>So the person can see what was replaced</td>
+</tr>
+<tr class="even">
+<td>A short sync log per person (last 50 events: time, issue key,
+Harvest entry ID, result, error message)</td>
+<td>To show sync status and errors</td>
+</tr>
+</tbody>
+</table>
+<p>Forge stores this data encrypted at rest, in the same location as
+your Jira site's data (data residency follows the host site).</p>
+<h2 id="data-sent-to-harvest">Data sent to Harvest</h2>
+<p>When a person logs time, the app sends to that person's Harvest
+account: the date, duration (or start and end time), the worklog note,
+the Harvest project and task, and a reference to the Jira issue (issue
+ID, project key and issue link). Harvest handles this data under its own
+terms and privacy policy.</p>
+<h2 id="data-read-from-harvest">Data read from Harvest</h2>
+<p>The app reads the connected person's own Harvest time entries,
+project and task assignments, and basic profile (name). It reads the
+person's email address once during connection to confirm the account and
+does not store it.</p>
+<h2 id="data-read-from-jira">Data read from Jira</h2>
+<p>The app reads worklogs, issue IDs and keys, project IDs and keys, the
+person's time zone, and permission checks. Worklogs are read and written
+as the person who owns them.</p>
+<h2 id="what-we-do-not-collect">What we do not collect</h2>
+<p>No analytics, telemetry, cookies, advertising IDs, issue titles or
+descriptions, attachments, or any data outside what is listed above. No
+data is sold or shared with anyone.</p>
+<h2 id="retention-and-deletion">Retention and deletion</h2>
+<ul>
+<li>A person can disconnect at any time on their "Harvest connection"
+settings page. This deletes their token immediately.</li>
+<li>People can also revoke the token in Harvest (Harvest ID →
+Developers) at any time.</li>
+<li>When the app is uninstalled, Atlassian keeps Forge storage for 28
+days and then deletes it.</li>
+<li>Data in Harvest and Jira (time entries and worklogs) belongs to you
+and stays there.</li>
+</ul>
+<h2 id="security">Security</h2>
+<p>The Harvest personal access token gives access to the person's
+Harvest data. The app uses it only for the actions described here, never
+logs it, and stores it only in Forge's secret storage. The app can only
+write worklogs on issues where the person is allowed to log work.</p>
+<h2 id="changes">Changes</h2>
+<p>We'll post updates to this page and change the date above.</p>
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:addle@weekedit.tw">addle@weekedit.tw</a></p>
+<footer><a href="/timebridge/">Support</a> · <a href="/timebridge/privacy.html">Privacy Policy</a> · <a href="/timebridge/terms.html">Terms of Use</a></footer>
+</body>
+</html>
